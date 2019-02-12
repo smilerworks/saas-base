@@ -91,7 +91,7 @@ Before we start make sure you have installed Python 3 and Node.js. Please follow
 
 1. Download the full zip or pull code from the repository, [here](https://help.github.com/articles/which-remote-url-should-i-use/) you can find full instruction:
 ```
-git clone https://github.com/CaravelKit/saas-base
+git clone https://github.com/smilerworks/saas-base
 cd saas-base
 ```
 2. Create a virtual environment (not necessarily but highly recommended):
@@ -275,25 +275,3 @@ Every time when you change something in your models, run the following command t
 ```
 flask dbinit -u
 ```
-
-## Future features
-We want to build the great product and we believe it's possible only when we collaborate with our users. So, we created a survey to figure out what is most important for you. Please [fill it up](https://goo.gl/forms/rCjQPeqgdPkTnfmB2) and we will develop next feature on your choice! 
-
-## Important note about this free version
-
-This version of our SaaS boilerplate is free and it will NOT have all the features. 
-
-## Authors
-
-[Caravel Kit](https://www.caravelkit.com)
-
-[SaaS Idea](https://www.saasidea.io)
-
-## License
-
-Copyright (c) 2019 Caravel Kit [www.caravelkit.com](www.caravelkit.com) under the [MIT license](https://opensource.org/licenses/MIT).
-If you are interested in the full-functional version please check our website [www.caravelkit.com](https://www.caravelkit.com) for pricing and conditions.
-
-## Feedback
-
-* If you find a bug please open an issue or drop us a line at [info@caravelkit.com](info@caravelkit.com).
